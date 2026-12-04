@@ -1,16 +1,17 @@
 {
-    "packageId":  "com.madar.madar_flutter",
-    "versionName":  "1.0.87",
-    "versionCode":  94,
-    "apkUrl":  "https://github.com/iptvappk-ctrl/madartv-updates/releases/download/v1.0.87-94/zaqzouka-1.0.87-94.apk",
-    "sha256":  "b816275691abed8806f16538adbebb9e7b99645ca5ebf77c867bd02f1ad16054",
-    "releaseNotes":  "زقزوقة TV v1.0.87: إصلاح جذري ودائم لبثوث الكورة وقنوات beIN والقنوات العربية عبر التبديل التلقائي بين HTTP/HTTPS واكتشاف الخوادم من Firebase Remote Config ومطابقة المباريات.",
-    "player":  {
-                   "packageName":  "com.madar.player",
-                   "versionCode":  37,
-                   "versionName":  "1.1.37",
-                   "apkUrl":  "https://github.com/iptvappk-ctrl/madartv-updates/releases/download/v1.0.87-94/zag-player-1.1.37.apk",
-                   "sha256":  "920b398e511702d2376b1c880fe2eb764295262566902fed4072d9f4f3a4949c",
-                   "releaseNotes":  "ZAG Player companion player update"
-               }
+    "packageName": "com.madar.madar_flutter",
+    "versionCode": 106,
+    "versionName": "1.0.99",
+    "apkUrl": "https://github.com/iptvappk-ctrl/madartv-updates/releases/download/v1.0.99-106/zaqzouka-1.0.99-106.apk",
+    "sha256": "aa2f8f5a05aa7761ae7ae12a696cc150199a9b9f1db0b3ec88200027fa699cc9",
+    "mandatory": true,
+    "releaseNotes": "تحديث جديد لضمان استقرار خدماتنا",
+    "player": {
+        "packageName": "com.madar.player",
+        "versionCode": 56,
+        "versionName": "1.1.56",
+        "apkUrl": "https://github.com/iptvappk-ctrl/madartv-updates/releases/download/v1.0.99-106/zag-player-1.1.56.apk",
+        "sha256": "ec992894e8b6ac0fd3a86120a4606dd39ea5576160f0fddbc2f788cc29e758a8",
+        "releaseNotes": "تحديث جديد لضمان استقرار خدماتنا"
+    }
 }
